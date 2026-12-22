@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h2>1. Секундомер</h2>
+    <h1 id="timer">00:00</h1>
+    <button onclick="startTimer()">Старт</button>
+    <button onclick="stopTimer()">Стоп</button>
+    <button onclick="resetTimer()">Сброс</button>
+
+    <h2>2. Исчезающее сообщение</h2>
+    <button onclick="sendMessage()">Отправить</button>
+    <p id="message"></p>
+
+    <h2>3. Дни до каникул</h2>
+    <input type="date" id="holidayDate">
+    <button onclick="calculateDays()">Посчитать</button>
+    <p id="days"></p>
+
+    <h2>4. Цифровые часы</h2>
+    <h1 id="clock"></h1>
+
+    <h2>5. Игра «Реакция»</h2>
+    <button id="reactionButton" onclick="reaction()">Начать игру</button>
+    <p id="result"></p>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
